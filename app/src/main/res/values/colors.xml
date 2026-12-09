@@ -1,0 +1,15 @@
+<resources>
+    <color name="primary">#385B91</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="container">#DAE6FF</color>
+    <color name="on_container">#11274B</color>
+    <color name="surface">#F9F9FF</color>
+    <color name="ink">#191C20</color>
+    <color name="muted">#454955</color>
+    <color name="outline">#747884</color>
+    <color name="inactive">#E4E7EF</color>
+    <color name="inactive_ink">#4D5260</color>
+    <color name="hero_start">#DCE8FF</color>
+    <color name="hero_end">#C6D8FA</color>
+    <color name="hero_text">#11274B</color>
+</resources>

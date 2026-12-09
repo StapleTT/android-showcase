@@ -1,0 +1,19 @@
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?attr/colorControlHighlight">
+    <item>
+        <selector>
+            <item android:state_enabled="false">
+                <shape>
+                    <corners android:radius="28dp" />
+                    <solid android:color="@color/inactive" />
+                </shape>
+            </item>
+            <item>
+                <shape>
+                    <corners android:radius="28dp" />
+                    <solid android:color="?attr/colorPrimary" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+</ripple>

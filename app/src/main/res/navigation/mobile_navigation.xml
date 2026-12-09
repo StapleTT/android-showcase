@@ -1,0 +1,16 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation" app:startDestination="@id/home">
+    <fragment android:id="@+id/home"
+        android:name="com.staplett.showcase.HomeFragment"
+        android:label="@string/home" />
+    <fragment android:id="@+id/mad_libs"
+        android:name="com.staplett.showcase.MadLibsFragment"
+        android:label="@string/mad_libs" />
+    <fragment android:id="@+id/sci_fi"
+        android:name="com.staplett.showcase.SciFiNameFragment"
+        android:label="@string/sci_fi" />
+    <fragment android:id="@+id/guess"
+        android:name="com.staplett.showcase.GuessNumberFragment"
+        android:label="@string/guess" />
+</navigation>

@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+    <ImageView
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/avatar"
+        android:importantForAccessibility="no" />
+    <TextView style="@style/Showcase.Section" android:text="@string/author" />
+    <TextView style="@style/Showcase.Body" android:text="@string/email" />
+</LinearLayout>

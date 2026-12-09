@@ -1,0 +1,40 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Showcase.Page">
+
+    <LinearLayout style="@style/Showcase.Column">
+        <TextView style="@style/Showcase.Title" android:text="@string/sci_heading" />
+
+        <TextView style="@style/Showcase.Body" android:text="@string/sci_intro" />
+
+        <TextView style="@style/Showcase.Result" android:id="@+id/result"
+            android:visibility="gone" android:textStyle="bold" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/first_name" style="@style/Showcase.Input" android:hint="@string/first_name"
+            android:inputType="textCapSentences" android:imeOptions="actionNext" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/last_name" style="@style/Showcase.Input" android:hint="@string/last_name"
+            android:inputType="textCapSentences" android:imeOptions="actionNext" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/city" style="@style/Showcase.Input" android:hint="@string/city"
+            android:inputType="textCapSentences" android:imeOptions="actionNext" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/school" style="@style/Showcase.Input" android:hint="@string/school"
+            android:inputType="textCapSentences" android:imeOptions="actionNext" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/pet_or_food" style="@style/Showcase.Input" android:hint="@string/pet_or_food"
+            android:inputType="textCapSentences" android:imeOptions="actionNext" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/sibling_or_character" style="@style/Showcase.Input" android:hint="@string/sibling_or_character"
+            android:inputType="textCapSentences" android:imeOptions="actionDone" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/generate" style="@style/Showcase.Button"
+            android:text="@string/generate_name" android:drawableStart="@drawable/ic_rocket" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Talan Matteson Showcase</string>
+    <string name="author">Talan Matteson</string>
+    <string name="email">staplett@pm.me</string>
+    <string name="home">Home</string>
+    <string name="mad_libs">Mad Libs</string>
+    <string name="sci_fi">Sci-Fi Name Generator</string>
+    <string name="guess">Guess the Number</string>
+    <string name="credits">Credits</string>
+
+    <string name="welcome">Hi, I’m Talan Matteson.</string>
+    <string name="tagline">Cybersecurity, self-hosting, and tiny computers.</string>
+    <string name="about">About me</string>
+    <string name="bio">I’m a high school student in the US studying computer science and cybersecurity in a career-tech program. I like taking things apart to see how they break, then building them back up so they don’t.</string>
+    <string name="interests">What I’m into</string>
+    <string name="security">Network security and Linux</string>
+    <string name="homelab">Self-hosting and small form factor PCs</string>
+    <string name="music">Beat Saber and clarinet</string>
+    <string name="avatar_desc">Portrait of Talan Matteson</string>
+    <string name="homelab_desc">Talan Matteson’s home server and network cables</string>
+    <string name="portfolio_link">Visit staplett.xyz</string>
+
+    <string name="choose_story">Pick a story, then fill in eight words to make it yours.</string>
+    <string name="random_story">I’m Feeling Lucky</string>
+    <string name="lucky_help">Your story will be picked when you tap Generate Story.</string>
+    <string name="story_help">Fill in all eight words.</string>
+    <string name="generate_story">Generate Story</string>
+    <string name="change_story">Change Story</string>
+    <string name="start_over">New Mad Lib</string>
+    <string name="required_word">Please enter a word.</string>
+
+    <string name="sci_heading">Invent a sci-fi identity</string>
+    <string name="sci_intro">Mix parts of your name, hometown, and favorites into a name and home planet.</string>
+    <string name="first_name">First name</string>
+    <string name="last_name">Last name</string>
+    <string name="city">City of birth</string>
+    <string name="school">School</string>
+    <string name="pet_or_food">Favorite pet or food</string>
+    <string name="sibling_or_character">Favorite sibling or mythical character</string>
+    <string name="generate_name">Generate Name</string>
+    <plurals name="minimum_length">
+        <item quantity="one">Enter at least %1$d character</item>
+        <item quantity="other">Enter at least %1$d characters</item>
+    </plurals>
+
+    <string name="guess_heading">Find the secret number</string>
+    <string name="guess_intro">Pick a number from 1 to 100.</string>
+    <string name="guess_hint">Your guess (1–100)</string>
+    <string name="submit_guess">Submit Guess</string>
+    <string name="new_game">New Game</string>
+    <string name="ready">Enter a guess to get started.</string>
+    <string name="bad_guess">Enter a whole number from 1 to 100.</string>
+    <string name="too_high">Too high!</string>
+    <string name="too_low">Too low!</string>
+    <string name="win">You got it!</string>
+    <plurals name="win_detail">
+        <item quantity="one">%1$d point this round. A new number is ready.</item>
+        <item quantity="other">%1$d points this round. A new number is ready.</item>
+    </plurals>
+    <string name="loss">Game Over</string>
+    <string name="loss_detail">%1$s The number was %2$d. Tap New Game to try again.</string>
+    <string name="strikes">Strikes left: %1$d / 10</string>
+    <string name="score">Score: %1$d</string>
+    <string name="best">Best round: %1$d</string>
+
+    <string name="app_by">App by Talan Matteson</string>
+    <string name="directions">How to play</string>
+    <string name="rules">Guess a whole number from 1 to 100. Each wrong guess uses one of your 10 strikes and tells you whether to aim higher or lower. A correct guess earns 50 points plus 5 per strike left and starts a new round. If you run out of strikes, tap New Game to try again. Score is the total for the current game. New Game clears it.</string>
+    <string name="sources">Sources</string>
+    <string name="source_portfolio">Portfolio biography\nhttps://staplett.xyz/about/</string>
+    <string name="source_mad">Mad Libs coursework\nhttps://github.com/SICTC-CS/2627pm-madlib-staplett</string>
+    <string name="source_sci">Sci-Fi Name Generator coursework\nhttps://github.com/SICTC-CS/2627pm-scifinamegenerator-staplett</string>
+    <string name="source_android">Android Navigation UI\nhttps://developer.android.com/guide/navigation/integrations/ui</string>
+    <string name="source_material">Material Design 3\nhttps://m3.material.io/</string>
+    <string name="source_font">Readex Pro font\nhttps://github.com/ThomasJockin/readexpro</string>
+    <string name="source_original">Profile and server photos provided by Talan Matteson. App and interface icons drawn for this app.</string>
+    <string name="no_browser">No browser is available on this device.</string>
+</resources>

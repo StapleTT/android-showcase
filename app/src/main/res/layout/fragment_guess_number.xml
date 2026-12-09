@@ -1,0 +1,48 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Showcase.Page">
+
+    <LinearLayout style="@style/Showcase.Column">
+        <TextView style="@style/Showcase.Title" android:text="@string/guess_heading" />
+
+        <TextView style="@style/Showcase.Body" android:text="@string/guess_intro" />
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:orientation="vertical"
+            android:background="@drawable/bg_hero" android:padding="18dp">
+        
+            <TextView style="@style/Showcase.Body" android:id="@+id/strikes"
+                android:textStyle="bold" android:textColor="@color/hero_text" />
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/strike_bar" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="6dp"
+                android:layout_marginBottom="12dp" android:max="10"
+                android:importantForAccessibility="no" app:indicatorColor="@color/hero_text"
+                app:trackColor="@color/hero_end" app:trackCornerRadius="3dp" app:trackThickness="6dp" />
+            <TextView style="@style/Showcase.Body" android:id="@+id/score"
+                android:textStyle="bold" android:textColor="@color/hero_text" />
+            <TextView style="@style/Showcase.Body" android:id="@+id/best"
+                android:textColor="@color/hero_text" />
+        </LinearLayout>
+
+        <TextView style="@style/Showcase.Result" android:id="@+id/feedback" android:text="@string/ready"
+            android:drawablePadding="10dp"
+            app:drawableTint="?attr/colorOnPrimaryContainer" />
+
+        <TextView style="@style/Showcase.Body" android:id="@+id/round_detail"
+            android:visibility="gone" android:layout_marginTop="8dp" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/guess_input" style="@style/Showcase.Input" android:hint="@string/guess_hint"
+            android:inputType="number" android:imeOptions="actionDone" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/submit" style="@style/Showcase.Button"
+            android:text="@string/submit_guess" android:drawableStart="@drawable/ic_target" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/new_game" style="@style/Showcase.Button.Secondary"
+            android:text="@string/new_game" android:drawableStart="@drawable/ic_reset" />
+    </LinearLayout>
+</ScrollView>

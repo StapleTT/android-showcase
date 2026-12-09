@@ -1,0 +1,31 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/credits_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="?attr/actionBarSize"
+        app:title="@string/credits" />
+
+    <ScrollView style="@style/Showcase.Page"
+        android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout style="@style/Showcase.Column">
+            <TextView style="@style/Showcase.Title" android:text="@string/app_by" />
+            <TextView style="@style/Showcase.Section" android:text="@string/directions" />
+            <TextView style="@style/Showcase.Body" android:text="@string/rules" />
+            <TextView style="@style/Showcase.Section" android:text="@string/sources" />
+            <TextView style="@style/Showcase.Source" android:text="@string/source_portfolio" />
+            <TextView style="@style/Showcase.Source" android:text="@string/source_mad" />
+            <TextView style="@style/Showcase.Source" android:text="@string/source_sci" />
+            <TextView style="@style/Showcase.Source" android:text="@string/source_android" />
+            <TextView style="@style/Showcase.Source" android:text="@string/source_material" />
+            <TextView style="@style/Showcase.Source" android:text="@string/source_font" />
+            <TextView style="@style/Showcase.Body" android:text="@string/source_original" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

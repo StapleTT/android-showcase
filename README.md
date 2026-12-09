@@ -1,4 +1,20 @@
-# **Portfolio Showcase App** 
+# Talan Matteson Showcase
+
+App by **Talan Matteson**.
+
+A Java Android portfolio with a Material You navigation drawer. Home introduces my interests, Mad Libs and Sci-Fi Name Generator bring two earlier projects into fragments, and Guess the Number tracks your current score and best round. Open **Credits** from the toolbar’s three-dot menu for game directions and sources.
+
+[Watch the emulator demo](docs/showcase-demo.mp4) to see all four fragments and Credits.
+
+## Run
+
+Open the project in Android Studio with Android SDK 37. Run the `app` configuration on an Android 7.0 (API 24) or newer device or emulator. Wallpaper-based colors are available on Android 12 and newer.
+
+```sh
+./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug
+```
+
+## Assignment brief
 
 ## **📋 Overview**
 

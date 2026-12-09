@@ -1,0 +1,12 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@id/home" android:icon="@drawable/ic_home"
+            android:title="@string/home" />
+        <item android:id="@id/mad_libs" android:icon="@drawable/ic_edit"
+            android:title="@string/mad_libs" />
+        <item android:id="@id/sci_fi" android:icon="@drawable/ic_rocket"
+            android:title="@string/sci_fi" />
+        <item android:id="@id/guess" android:icon="@drawable/ic_target"
+            android:title="@string/guess" />
+    </group>
+</menu>

@@ -1,0 +1,53 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Showcase.Page">
+
+    <LinearLayout style="@style/Showcase.Column">
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_hero" android:orientation="vertical"
+            android:padding="22dp">
+        
+            <ImageView
+                android:layout_width="76dp" android:layout_height="76dp"
+                android:contentDescription="@string/avatar_desc"
+                android:scaleType="centerCrop" android:src="@drawable/avatar" />
+        
+            <TextView style="@style/Showcase.Title" android:layout_marginTop="14dp"
+                android:text="@string/welcome" android:textColor="@color/hero_text" />
+            <TextView style="@style/Showcase.Body" android:layout_marginTop="4dp"
+                android:text="@string/tagline" android:textColor="@color/hero_text"
+                android:textStyle="italic" />
+        </LinearLayout>
+
+        <TextView style="@style/Showcase.Section" android:text="@string/about" />
+
+        <TextView style="@style/Showcase.Body" android:text="@string/bio" />
+
+        <TextView style="@style/Showcase.Section" android:text="@string/interests" />
+
+        <ImageView
+            android:layout_width="match_parent" android:layout_height="196dp"
+            android:layout_marginTop="3dp" android:scaleType="centerCrop"
+            android:contentDescription="@string/homelab_desc" android:src="@drawable/server" />
+
+        <TextView style="@style/Showcase.Body" android:text="@string/security"
+            android:minHeight="42dp" android:gravity="center_vertical"
+            android:drawablePadding="12dp" app:drawableTint="?attr/colorPrimary"
+            app:drawableStartCompat="@drawable/ic_code" />
+
+        <TextView style="@style/Showcase.Body" android:text="@string/homelab"
+            android:minHeight="42dp" android:gravity="center_vertical"
+            android:drawablePadding="12dp" app:drawableTint="?attr/colorPrimary"
+            app:drawableStartCompat="@drawable/ic_server" />
+
+        <TextView style="@style/Showcase.Body" android:text="@string/music"
+            android:minHeight="42dp" android:gravity="center_vertical"
+            android:drawablePadding="12dp" app:drawableTint="?attr/colorPrimary"
+            app:drawableStartCompat="@drawable/ic_music" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/portfolio" style="@style/Showcase.Button.Secondary"
+            android:text="@string/portfolio_link" app:drawableStartCompat="@drawable/ic_link" />
+    </LinearLayout>
+</ScrollView>

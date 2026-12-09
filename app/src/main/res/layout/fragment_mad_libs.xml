@@ -1,0 +1,62 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Showcase.Page">
+
+    <LinearLayout style="@style/Showcase.Column">
+        <LinearLayout android:id="@+id/selection" style="@style/Showcase.Column"
+            android:paddingTop="0dp">
+            <TextView style="@style/Showcase.Title" android:text="@string/mad_libs" />
+            <TextView style="@style/Showcase.Body" android:text="@string/choose_story" />
+            <LinearLayout android:id="@+id/story_choices"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:orientation="vertical" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/lucky" style="@style/Showcase.Button.Secondary"
+                android:text="@string/random_story" android:drawableStart="@drawable/ic_shuffle" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/input_stage" style="@style/Showcase.Column"
+            android:paddingTop="0dp" android:visibility="gone">
+            <TextView style="@style/Showcase.Title" android:id="@+id/input_title" />
+            <TextView style="@style/Showcase.Body" android:id="@+id/input_help" />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/word_1" style="@style/Showcase.Input"
+                android:inputType="textCapSentences" android:imeOptions="actionNext" />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/word_2" style="@style/Showcase.Input"
+                android:inputType="textCapSentences" android:imeOptions="actionNext" />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/word_3" style="@style/Showcase.Input"
+                android:inputType="textCapSentences" android:imeOptions="actionNext" />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/word_4" style="@style/Showcase.Input"
+                android:inputType="textCapSentences" android:imeOptions="actionNext" />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/word_5" style="@style/Showcase.Input"
+                android:inputType="textCapSentences" android:imeOptions="actionNext" />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/word_6" style="@style/Showcase.Input"
+                android:inputType="textCapSentences" android:imeOptions="actionNext" />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/word_7" style="@style/Showcase.Input"
+                android:inputType="textCapSentences" android:imeOptions="actionNext" />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/word_8" style="@style/Showcase.Input"
+                android:inputType="textCapSentences" android:imeOptions="actionDone" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/generate" style="@style/Showcase.Button"
+                android:text="@string/generate_story" android:drawableStart="@drawable/ic_edit" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/change_story" style="@style/Showcase.Button.Secondary"
+                android:text="@string/change_story" android:drawableStart="@drawable/ic_reset" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/output_stage" style="@style/Showcase.Column"
+            android:paddingTop="0dp" android:visibility="gone">
+            <TextView style="@style/Showcase.Title" android:id="@+id/story_title" />
+            <TextView style="@style/Showcase.Result" android:id="@+id/story_text" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/start_over" style="@style/Showcase.Button.Secondary"
+                android:text="@string/start_over" android:drawableStart="@drawable/ic_reset" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
