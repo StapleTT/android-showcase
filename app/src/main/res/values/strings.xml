@@ -17,7 +17,7 @@
     <string name="homelab">Self-hosting and small form factor PCs</string>
     <string name="music">Beat Saber and clarinet</string>
     <string name="avatar_desc">Portrait of Talan Matteson</string>
-    <string name="homelab_desc">Talan Matteson’s home server and network cables</string>
+    <string name="desktop_desc">Inside Talan Matteson’s desktop PC</string>
     <string name="portfolio_link">Visit staplett.xyz</string>
 
     <string name="choose_story">Pick a story, then fill in eight words to make it yours.</string>

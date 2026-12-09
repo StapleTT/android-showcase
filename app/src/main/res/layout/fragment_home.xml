@@ -29,7 +29,7 @@
         <ImageView
             android:layout_width="match_parent" android:layout_height="196dp"
             android:layout_marginTop="3dp" android:scaleType="centerCrop"
-            android:contentDescription="@string/homelab_desc" android:src="@drawable/server" />
+            android:contentDescription="@string/desktop_desc" android:src="@drawable/desktop" />
 
         <TextView style="@style/Showcase.Body" android:text="@string/security"
             android:minHeight="42dp" android:gravity="center_vertical"
